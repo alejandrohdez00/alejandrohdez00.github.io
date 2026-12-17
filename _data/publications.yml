@@ -4,6 +4,17 @@
 #   links: any of arxiv, pdf, code, project, video, slides, poster, doi
 #   note: "* equal contribution"
 
+- title: "The Alien Space of Science: Sampling Coherent but Cognitively Unavailable Research Directions"
+  url: "https://arxiv.org/abs/2603.01092"
+  authors: "A. H. Artiles, M. Weiss, L. Brinkmann, I. Rahwan, B. Schölkopf, C. Pal, H. Larochelle, A. Goyal, N. Rahaman"
+  venue: "Advances in Neural Information Processing Systems (NeurIPS), Main Track"
+  venue_short: "NeurIPS 2026"
+  year: 2026
+  selected: true
+  summary: "Sampling scientifically coherent research directions that lie beyond the ideas existing research communities are most likely to produce."
+  links:
+    arxiv: "https://arxiv.org/abs/2603.01092"
+
 - title: "TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models"
   url: "https://arxiv.org/abs/2611.41328"
   authors: "A. H. Artiles, A. Sinha, M. Weiss, A. Goyal, N. Rahaman"
@@ -15,17 +26,6 @@
   links:
     arxiv: "https://arxiv.org/abs/2611.41328"
     pdf: "https://arxiv.org/pdf/2611.41328"
-
-- title: "The Alien Space of Science: Sampling Coherent but Cognitively Unavailable Research Directions"
-  url: "https://arxiv.org/abs/2603.01092"
-  authors: "A. H. Artiles, M. Weiss, L. Brinkmann, I. Rahwan, B. Schölkopf, C. Pal, H. Larochelle, A. Goyal, N. Rahaman"
-  venue: "Advances in Neural Information Processing Systems (NeurIPS), Main Track"
-  venue_short: "NeurIPS 2026"
-  year: 2026
-  selected: true
-  summary: "Sampling scientifically coherent research directions that lie beyond the ideas existing research communities are most likely to produce."
-  links:
-    arxiv: "https://arxiv.org/abs/2603.01092"
 
 - title: "Time Machine Experiments: Using Historically-Bounded AI for Inquiry into the Human Mind"
   url: "https://arxiv.org/abs/2609.15468"
