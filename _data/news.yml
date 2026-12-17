@@ -2,6 +2,9 @@
 # The first 6 items show on the homepage; older ones go under "Older news".
 # NOTE: dates marked "check" are approximate. Please correct them.
 
+- date: 2026-12-17
+  text: "*TextCraft*, a text-native strategy benchmark and training ground for language models, was accepted to **ICLR 2027**! 🎉 [Paper](https://arxiv.org/abs/2611.41328)"
+
 - date: 2026-09-25   # check
   text: "*The Alien Space of Science* was accepted to the **NeurIPS 2026 Main Track**! 🎉 [Paper](https://arxiv.org/abs/2603.01092)"
 
